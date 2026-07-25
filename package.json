@@ -1,0 +1,36 @@
+{
+	"name": "@bkircher/pi-save-md",
+	"version": "0.1.0",
+	"keywords": [
+		"pi-package"
+	],
+	"type": "module",
+	"scripts": {
+		"lint": "biome lint .",
+		"format": "biome format --write .",
+		"test": "tsx --test tests/*.test.ts",
+		"typecheck": "tsc"
+	},
+	"files": [
+		"extensions"
+	],
+	"pi": {
+		"extensions": [
+			"./extensions"
+		]
+	},
+	"engines": {
+		"node": ">=26"
+	},
+	"peerDependencies": {
+		"@earendil-works/pi-ai": "^0.80.0",
+		"@earendil-works/pi-coding-agent": "^0.80.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.5.5",
+		"tsx": "^4.23.1",
+		"typescript": "^7.0.2"
+	},
+	"description": "Saves last output as Markdown file",
+	"author": "bkircher@0xadd.de"
+}
