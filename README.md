@@ -21,3 +21,10 @@ tool-call blocks, and refuses to overwrite an existing file.
 Adapted from Dillon Mulroy's [save-md extension].
 
 [save-md extension]: https://github.com/dmmulroy/.dotfiles/tree/main/home/.pi/agent/extensions/save-md
+
+
+License
+-------
+
+This repository is for personal use. Feel free to fork and adapt for your own
+needs.
